@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interview Victor on your own AI</title>
+<meta name="description" content="A job application you can question. The chat answers on your own AI account, built with TensorPass AI Connect.">
+<!-- After creating a site key for this domain, add data-site-key="tpk_..." to the next tag. -->
+<script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js" defer></script>
+<script src="facts.js" defer></script>
+<script src="chat.js" defer></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="pitch">
+    <h1>Interview me on your own AI.</h1>
+    <p class="lead">I'm Victor, and I'm applying to be TensorPass's Social Media and Creator Manager. Ask this chat about my work, including what I haven't done yet.</p>
+    <p>Your AI account writes the answers, so running this page costs me nothing. That's the idea behind AI Connect, and you get it faster by using it than by reading about it.</p>
+    <p class="links"><a href="#awards">The Chatbot Awards</a> <a href="#posts">Three posts</a> <a href="#brief">Creator brief</a></p>
+  </div>
+  <aiconnect-chat variant="inline" credit
+    heading="Ask about Victor"
+    intro="What would you ask in the first interview?"
+    placeholder="Ask about my work"
+    system="You answer questions about Victor Carvalho, who is applying to be Social Media and Creator Manager at TensorPass. Call read_experience before every answer about him and use only what it returns. If the facts don't cover a question, say so and suggest asking Victor directly. State his gaps plainly when asked. Never invent numbers, clients or experience, and don't oversell. Keep answers under 120 words, in plain language, in the visitor's language."
+    suggestions='["What has he grown, with numbers?", "What hasn&#39;t he done yet?", "Has he worked with AI companies?"]'
+    tool-labels='{"read_experience": "Reading Victor&#39;s work history"}'></aiconnect-chat>
+</header>
+
+<main>
+  <section id="awards" class="awards">
+    <div>
+      <h2>The Chatbot Awards</h2>
+      <p class="note">A 46-second pilot for a series I'd run on your X and Instagram. The chatbots are fictional and the answers are simulated.</p>
+      <video controls playsinline preload="metadata" poster="poster.jpg" width="1920" height="1080" src="chatbot-awards.mp4"></video>
+      <div class="why">
+        <div><h3>Why this idea</h3><p>Most people have asked a website a simple question and got a useless answer. That's a joke people send to a friend, and AI Connect is the punchline.</p></div>
+        <div><h3>How it becomes a series</h3><p>Each week, one question goes to real websites, picked from the comments. We show the full, unedited answers and score them on three things: did it answer, how long it took, and how many steps it needed.</p></div>
+        <div><h3>First four questions</h3><p>"Can I return this without the box?"<br>"Is this safe for a nut allergy?"<br>"Which plan is cheapest for two people?"<br>"Can I change the name on my booking?"</p></div>
+        <div><h3>The rules</h3><p>Same question for every site. No edited answers. If TensorPass's own chat gets one wrong, that goes in the video too.</p></div>
+        <div><h3>What I'd measure</h3><p>Shares and suggested sites in the comments first, then wallet installs from each episode's link.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="posts">
+    <h2>Three posts</h2>
+    <p class="note">Your hiring page asks for three posts and a creator brief for a public AI app. I picked yours.</p>
+    <div class="posts">
+      <article>
+        <h3>X, for people who pay for AI</h3>
+        <blockquote>You already pay for ChatGPT or Claude.<br><br>So why does every website make you talk to its own worse chatbot?<br><br>With AI Wallet, the site's chat answers on your account instead. Your sign-in stays in the wallet.<br><br>Try it on our site: tensorpass.app</blockquote>
+        <p><b>With it:</b> a screen recording of one question and its answer.<br><b>I'd watch:</b> wallet installs from the link.</p>
+      </article>
+      <article>
+        <h3>X, for people who run a site</h3>
+        <blockquote>What an AI chat costs a website:<br><br>Your own API key: you pay for every answer<br>A chatbot subscription: you pay every month<br>AI Connect: 0. Each answer runs on the visitor's own AI account<br><br>It's open source: github.com/tensorpass/aiconnect</blockquote>
+        <p><b>With it:</b> the script tag and the chat it creates, side by side.<br><b>I'd watch:</b> clicks to GitHub and new site keys.</p>
+      </article>
+      <article>
+        <h3>Instagram Reel, for everyone</h3>
+        <blockquote>Cover: "The Chatbot Awards"<br><br>Caption: Three chatbots. One simple question. Nobody answered it.<br><br>The bots are made up, but you've met all of them. Which one is your bank?<br><br>Tell us which site to test next.</blockquote>
+        <p><b>With it:</b> a vertical cut of the video above.<br><b>I'd watch:</b> shares first, then installs. The comments become a list of sites to contact.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="brief">
+    <h2>Creator brief</h2>
+    <p class="note">One page, for a creator who already reviews AI tools.</p>
+    <dl>
+      <dt>The one thing to show</dt><dd>A website answers you with the AI account you already have.</dd>
+      <dt>Your video</dt><dd>30 to 45 seconds, vertical, in your own voice. Show the real screen, and don't speed up the answer without saying so.</dd>
+      <dt>Do this on camera</dt><dd>Open tensorpass.app. Connect your AI in AI Wallet. Ask the site a question you really have. Show the account name next to the answer.</dd>
+      <dt>Open with</dt><dd>Your own line, or this one: "This website is using my ChatGPT, and I'm fine with it."</dd>
+      <dt>Please say</dt><dd>Your sign-in stays in the wallet, and answers count towards your own plan's limits.</dd>
+      <dt>Please don't say</dt><dd>"Free AI" or "unlimited". The site pays nothing, but the visitor still uses their own plan.</dd>
+      <dt>If it breaks</dt><dd>Tell us before you post. If you didn't like something, you can say so in the video.</dd>
+      <dt>Disclosure</dt><dd>Mark it as a paid partnership, using the platform's own label.</dd>
+      <dt>How we'll measure it</dt><dd>One link per creator. We count installs and first questions asked, and the creators who bring them get booked again.</dd>
+      <dt>To agree before filming</dt><dd>Fee, posting date, one round of fact checks, and whether TensorPass can repost the video.</dd>
+    </dl>
+  </section>
+
+</main>
+
+<footer>
+  <p>Victor Carvalho, Lisbon. <a href="https://www.linkedin.com/in/victor-carvalho-2360b2204">LinkedIn</a> <a href="https://x.com/cage_cwb">X</a></p>
+  <p>Built with AI Connect, with help from Claude. This is my own application project, not an official TensorPass page.</p>
+</footer>
+</body>
+</html>
